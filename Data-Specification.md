@@ -1,9 +1,6 @@
-## Tangerine Data Specification v0.1
+### v0.1
 
-
-
-This document is arranged with "inheritance." Assume any indented children also contain the attributes of their parents. Tangerine and Tangerine Class children show the differences between the two applications.
-
+This document is arranged with "inheritance." Assume any indented children also contain the attributes of their parents. `Tangerine` and `Tangerine Class` children show the differences between the two applications.
 
 CouchDB
 
