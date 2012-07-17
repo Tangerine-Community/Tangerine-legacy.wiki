@@ -8,39 +8,51 @@ CouchDB
         "_id" : "UUID"
     }
 
+  Curricula (Tangerine Class)
+   
+    {
+      "name"       : "String",
+      "week"       : 0,
+      "collection" : "curriculum"
+    }
+
+  Klass (Tangerine Class)
+  
+    {
+      "curriculumId" : "(curriculum._id UUID)",
+      "year"         : "(String)",
+      "grade"        : "(String)",
+      "stream"       : "(String)"
+    }
+
+  Student
+  
+    {
+      "name"   : "(String)",
+      "gender" : "(String)",
+      "age"    : "(String)"
+    }
 
   Assessments
 
     {
-      "name": "String",
+      "name"         : "(String)",
       "assessmentId" : "(assessment._id UUID)",
-      "collection" : "assessment"
+      "group"        : "(String)",
+      "collection"   : "assessment"
     }
-
-    Tangerine
-    {
-      "group" : "String"
-    }
-
-    Tangerine Class
-    {
-      "klass" : "String",
-      "week" : 0,
-      "collection" : "klassAssessment"
-    }
-
 
   Subtest
 
     {
-      "name" : "(String) Student Information",
-      "assessmentId" : "(assessment._id UUID)",
-      "collection" : "subtest",
+      "name"           : "(String) Student Information",
+      "assessmentId"   : "(assessment._id UUID)",
+      "collection"     : "subtest",
       "enumeratorHelp" : "Answer the questions below.",
-      "studentDialog" : "Please answer these questions.",
-      "order" : 0, 
-      "prototype" : "survey | grid | location | id | datetime | consent",
-      "skippable" : false
+      "studentDialog"  : "Please answer these questions.",
+      "order"          : 0, 
+      "prototype"      : "survey | grid | location | id | datetime | consent",
+      "skippable"      : false
     }
 
     Prototypes
@@ -52,11 +64,18 @@ CouchDB
       
       Grid
       {
-        "items" : ["(String)", "...", "(String)"],
-        "columns" : 0,
-        "autostop" : 0,
-        "timer" : 0,
-        "variableName" : "(String)"
+        "items"        : ["(String)", "...", "(String)"],
+        "columns"      : 0,
+        "autostop"     : 0,
+        "timer"        : 0,
+        "variableName" : "(String)",
+        "randomize"    : (Boolean),       
+      }
+      
+      Grid (Tangerin Class)
+      {
+        "captureLastAttempted" : (Boolean),
+        "endOfLine"            : (Boolean)
       }
       
       Location
