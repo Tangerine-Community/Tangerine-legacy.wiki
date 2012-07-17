@@ -28,9 +28,10 @@ CouchDB
   Student
   
     {
-      "name"   : "(String)",
-      "gender" : "(String)",
-      "age"    : "(String)"
+      "name"    : "(String)",
+      "gender"  : "(String)",
+      "age"     : "(String)",
+      "klassId" : "(klass.id UUID)
     }
 
   Assessments
