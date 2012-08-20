@@ -21,7 +21,9 @@ _See also [Tangerine:Class](#tangerine_class)_
 ## P
 ### <a id='part'></a>Part
 
-A curriculum is a group of subtests that are further grouped into parts, roughly analogous to a week or other measured time, during which the contents of the subtest are expected to be taught. 
+Parts are groups of subtests within a curriculum. A single part is roughly analogous to a week or another amount of time, during which the contents of the subtests are expected to be taught. 
+
+For example: during the first week the students focus on part 1, which contains two subtests of letters and words. Part 2 would contain letters and words but be more advanced.
 
 ### <a id='prototype'></a>Prototype
 
