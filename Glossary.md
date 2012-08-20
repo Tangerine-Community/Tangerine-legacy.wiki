@@ -19,6 +19,10 @@ _See also [Tangerine:Class](#tangerine_class)_
 
 
 ## P
+### <a id='part'></a>Part
+
+A curriculum is a group of subtests that are further grouped into parts, roughly analogous to a week or other measured time, during which the contents of the subtest are expected to be taught. 
+
 ### <a id='prototype'></a>Prototype
 
 The functional difference between subtests. The prototype component of a subtest allows arbitrary information to be collected, (e.g. grids, surveys, date and time, etc.) 
