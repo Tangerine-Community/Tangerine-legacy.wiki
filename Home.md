@@ -7,6 +7,8 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 # References
 
+[The Clockwork Tangerine](https://github.com/Tangerine-Community/Tangerine/wiki/The-Clockwork-Tangerine) - Introduction to development technologies
+
 [Glossary](https://github.com/Tangerine-Community/Tangerine/wiki/Glossary)
 
 [Data specification](https://github.com/Tangerine-Community/Tangerine/wiki/Data-Specification)
