@@ -1,6 +1,8 @@
 This document serves as a notepad for a specific collaboration effort.
 
-    1) When the timer is set to over 60 seconds, the screen should flash yellow 60 seconds after the timer has been started. At this time, a prompt should come up telling the assessor, ‘Please mark the item the child is now attempting.’
+    1) When the timer is set to over 60 seconds, the screen should flash yellow 60 seconds 
+    after the timer has been started. At this time, a prompt should come up telling the 
+    assessor, ‘Please mark the item the child is now attempting.’
 
 
 First of all an object-wide variable needs to be set so that the original functionality will be preserved, except when this one variable equals true. Later we will want to make this variable editable by someone designing the assessment, but for now we can set the variable manually in `initialize()` something like `@captureItemAtMinute = true;`
@@ -16,8 +18,10 @@ useful variable: `@timeElapsed` inside `updateCountdown()`
     ## Inside updateCountdown()
     
     if @captureItemAtMinute == true && @timerRunning == true && @timeElapsed => 60
-      # Here you need flash yellow, show prompt, change mode to mark item at 60 and save that to new variable and mark the item on the screen with a blue bracket.
-      # After the item is marked the @mode should change back to "mark," restoring the functionality of the original grid.
+      # Here you need flash yellow, show prompt, change mode to mark item at 60 and 
+        save that to new variable and mark the item on the screen with a blue bracket.
+      # After the item is marked the @mode should change back to "mark," restoring 
+        the functionality of the original grid.
 
 ### Flashing yellow
 
