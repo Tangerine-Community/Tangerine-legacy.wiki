@@ -1,15 +1,18 @@
-This document serves as a notepad for a specific collaboration effort.
+This document serves as a notepad for a specific collaboration effort. Here we take the specs given from our managers and translate them into language specific to the structure of the program, providing pseudo-code and specific variable and function names as needed.
 
-    1) When the timer is set to over 60 seconds, the screen should flash yellow 60 seconds 
-    after the timer has been started. At this time, a prompt should come up telling the 
-    assessor, ‘Please mark the item the child is now attempting.’
+---
 
+#### Specs
+
+  1. When the timer is set to over 60 seconds [_fet: recommend setting option in grid editor_], the screen should flash yellow 60 seconds after the timer has been started. At this time, a prompt should come up telling the enumerator, ‘Please mark the item the child is now attempting.’
+  1. When the assessor marks this item, a blue outline should appear around that item. We save the index number of this item to the results.
+  1. The sub-test continues as normal, (counting down, stopping, etc.).
 
 First of all an object-wide variable needs to be set so that the original functionality will be preserved, except when this one variable equals true. Later we will want to make this variable editable by someone designing the assessment, but for now we can set the variable manually in `initialize()` something like `@captureItemAtMinute = true;`
 
-Now every time the behavior of the grid needs to deviate from the original behavior we can check to make sure the @positiveTimerMode is true.
+Now every time the behavior of the grid needs to deviate from the original behavior we can check to make sure the `@positiveTimerMode` is true.
 
-Later this can be a settable option in GridPrototypeEdit.coffee.
+Later this can be a settable option in _GridPrototypeEdit.coffee_.
 
 ### Start a timer to count to 60
 
@@ -41,7 +44,7 @@ use different color
 
 this requires a different click handler for the `@mode`. Sometimes a click on the grid marks an item as incorrect. The way it's programed now, when the timer runs down to 0 a prompt asks you to select the last item. Now a click on the grid will cause the item to be marked. This is done by switching the `@mode` variable from "mark" to "last".
 
-**In `initialize()`**
+#####In `initialize()`
 
 a `@modeHandlers` variable is set. It contains variables that point to different functions. This allows a call to `@modeHandler[@mode](args)` to be a different function if `@mode` is set to "last" or "mark". You will need a new hash key and function for `@modeHandler`, perhaps something like "attempted_minute."
 
@@ -51,12 +54,6 @@ Every Subtest "Prototype" (survey, grid, id, etc.) has a `getResults` function t
 
 ### Displaying the results
 
-**in result/CSVView.coffee**
+#####In _result/CSVView.coffee_
 
 Since the output of the CSV column's is so important, these are handled differently for every prototype. Some information that is saved by the prototype is not displayed to users but only serves as an internal sanity check for us developers. The data that we chose to expose is decided here in the `render()` function. A `First we iterate over the first result to make a list of columns.
-  
-    2) When the assessor marks this item, a blue outline should appear around that item. We save the index number of this item to the results.
-
--
-
-    3) The sub-test continues as normal, (counting down, stopping, etc.).
