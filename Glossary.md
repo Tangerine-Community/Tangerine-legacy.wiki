@@ -2,6 +2,8 @@
 
 ### <a id='assessment'></a>Assessment
 
+[_Note: This definition being merged with [Part](#part). Needs discussion._]
+
 A collection of [subtests](#subtest) created on Tangerine Central for use on mobile devices to collect various data.
 
 ## C
@@ -20,6 +22,8 @@ _See also [Tangerine:Class](#tangerine_class)_
 
 ## P
 ### <a id='part'></a>Part
+
+[_Note: This definition being merged with [Assessment](#assessment). Needs discussion._]
 
 Parts are groups of subtests within a curriculum. A single part is roughly analogous to a week or another amount of time, during which the contents of the subtests are expected to be taught. 
 
