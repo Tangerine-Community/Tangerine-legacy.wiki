@@ -55,8 +55,8 @@ With a few modifications to the way we use CouchDB, we can offer a respectable m
 If we save everything that is related to a group (assessments and results) into a separate database we can take advantage of CouchDB's `reader` and `admin` privileges, which will give our clients better control over their data.
 
 #### Note
-	
-	This would also require us to save the Tangerine application files (all javascript) to the database as well. While it's easy, it would be wise to monitor the versions well. One solution might be to allow users to select from previous versions, which we keep located in several databases on iris couch.com.  
+
+> This would also require us to save the Tangerine application files (all javascript) to the database as well. While it's easy, it would be wise to monitor the versions well. One solution might be to allow users to select from previous versions, which we keep located in several databases on iris couch.com.  
 
 ### Robbert (sic), the security bot
 
