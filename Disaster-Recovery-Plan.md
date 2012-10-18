@@ -1,6 +1,8 @@
+Things have gone wrong. What do you do to recover?
+
 # Figure out what happened
 
-* Check the couchdb logs: http://tangerine.iriscouch.com/_log?bytes=100000
+* Check the couchdb logs: [http://tangerine.iriscouch.com/_log?bytes=100000](http://tangerine.iriscouch.com/_log?bytes=100000)
 
 # Get the data back
 
@@ -8,7 +10,7 @@
 
 * Is the database gone? We should have continuous replication of the main database to another server. Restore the database from there.
 
-* No backups? Check with the hosting provider for backups. Still no luck? Data from active projects should still be on the tablets. Couch push the appropriate branch/version from github (look here for clues: https://github.com/Tangerine-Community/Tangerine/commits/master). Saving to the cloud from the tablets will push all of the data from the tablets (expect this to take longer because all data must be sent). This will not push all of the assessments, subtests and questions though - they exist on the tablets but they are not included during a cloud save. One approach to get these back would be to add an upload assessments button to the app. The tablets would then in-app-update and use the upload assessments button to send the assessments back to the central server.
+* No backups? Check with the hosting provider for backups. Still no luck? Data from active projects should still be on the tablets. Couch push the appropriate branch/version from github (look here for clues: https://github.com/Tangerine-Community/Tangerine/commits/master) back to the central server. Saving to the cloud from the tablets will push all of the data from the tablets (expect this to take longer because all data must be sent). This will not push all of the assessments, subtests and questions though - they exist on the tablets but they are not included during a cloud save. One approach to get these back would be to add an upload assessments button to the app. The tablets would then in-app-update and use the upload assessments button to send the assessments back to the central server.
 
 # Fix the problem so that it won't happen again
 
