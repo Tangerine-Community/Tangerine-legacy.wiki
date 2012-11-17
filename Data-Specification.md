@@ -1,3 +1,5 @@
+> _Note:_ this document is out of date.
+
 ### v0.1
 
 This document is arranged with "inheritance." Assume any indented children also contain the attributes of their parents. `Tangerine` and `Tangerine Class` children show the differences between the two applications.
