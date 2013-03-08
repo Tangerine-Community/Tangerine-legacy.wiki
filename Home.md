@@ -4,10 +4,13 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 [Solutions for keeping tablets charged](https://github.com/Tangerine-Community/Tangerine/wiki/Solutions-for-Keeping-Tablets-Charged)
 
+[First order logic and truth tables 101](https://github.com/Tangerine-Community/Tangerine/wiki/First-order-logic-and-truth-tables-101) A little debugging help for skip logic.
 
 # References
 
 [The Clockwork Tangerine](https://github.com/Tangerine-Community/Tangerine/wiki/The-Clockwork-Tangerine) - Introduction to development technologies
+
+[Subtest Editor](https://github.com/Tangerine-Community/Tangerine/wiki/Subtest-editor)
 
 [Glossary](https://github.com/Tangerine-Community/Tangerine/wiki/Glossary)
 
