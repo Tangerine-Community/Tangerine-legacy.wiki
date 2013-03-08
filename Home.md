@@ -4,7 +4,7 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 [Solutions for keeping tablets charged](https://github.com/Tangerine-Community/Tangerine/wiki/Solutions-for-Keeping-Tablets-Charged)
 
-[First order logic and truth tables 101](https://github.com/Tangerine-Community/Tangerine/wiki/First-order-logic-and-truth-tables-101) A little debugging help for skip logic.
+[First order logic and truth tables 101](https://github.com/Tangerine-Community/Tangerine/wiki/First-order-logic-and-truth-tables-101) - A little debugging help for skip logic.
 
 # References
 
