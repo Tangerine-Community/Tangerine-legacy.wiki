@@ -57,15 +57,39 @@ references the `SurveyView`, which has spawned `QuestionView`s, one of which is 
 
 `answer` must either be a string (if `Question.type` is `"open"` or `"single"`) or an `Object` if 
 
- setOptions: (options) =>
+#####setOptions( options )
 
-  setAnswer: (answer) =>
+`options` is an array of objects containing two properties `label` and `value`. 
 
-  setMessage: (message) =>
+    @setOptions
+      [
+        {
+          label:'apples'
+          value:'fruit'
+        }
+      ]
+    
 
-  setPrompt: (prompt) =>
+`label` is what the user sees. `value` is what gets recorded in the database.
 
-  setHint: (hint) =>
+#####setAnswer( answer )
+
+This will set the answer for a question, in effect, selecting an option for the user. `answer` is a string that is the `value` of an option.
+
+    @setOptions [{label:"English",value:"en"},{label:"Deutsch",value:"de"}]
+    @setAnswer "de" if Tangerine.user.name == "carmen"
+
+#####@setMessage( message )
+
+Sets the error message that appears above the prompt.
+
+#####@setPrompt( prompt )
+
+Sets the prompt.
+
+#####@setHint( hint )
+
+Sets the grey hint text under the prompt.
 
 ### Syntax verification
 
