@@ -2,15 +2,15 @@
 
 ## Questions
 
-Please note that these methods and variables are only available on the `Question` level. While similar methods and variables may exist on other levels but these listed below are specific to `Question`s.
-
 ### Display Code
+
+Please note that these methods and variables are only available on the `Question` level. While similar methods and variables may exist on the `Subtest` level those listed below are specific to `Question`s.
 
 Any code you supply in this field will execute when this question is shown. **Focus Mode** must be set to **on**, as the execution is tied to the `Question`'s `"show"` event. 
 
-The code is executed within the scope of the `QuestionView` using `.apply(@, [yourCode])`. So while you have access to all global window objects, and in particular the `ViewManager` through `window.vm`, all references to `this` / `@` will refer to the current question.
+The code is executed within the scope of the `QuestionView` using `.apply(@, [yourCode])`. So while you have access to all global window objects, and in particular the `ViewManager` through `window.vm`, all references to `this` / `@` will refer to the current question (i.e. the question's "my answer" variable is @answer).
 
-Handling skipping should not be necessary since if a question is skipped, its **display code** will not be executed.
+Handling question skipping should not be necessary since if a question is skipped, its **display code** will not be executed.
 
 #### Member variables
 
