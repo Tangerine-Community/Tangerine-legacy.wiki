@@ -2,9 +2,13 @@
 
 ### <a id='assessment'></a>Assessment
 
-[_Note: This definition being merged with [Part](#part). Needs discussion._]
+_This definition being merged with [Part](#part). Needs discussion._
 
 A collection of [subtests](#subtest) created on Tangerine Central for use on mobile devices to collect various data.
+
+### <a id='action_on_display'></a>Action on Display
+
+Chunks of code that belong to either a [question](#question) or a [subtest](#subtest). It is executed when the associated object is displayed to the user.
 
 ## C
 
@@ -23,7 +27,7 @@ _See also [Tangerine:Class](#tangerine_class)_
 ## P
 ### <a id='part'></a>Part
 
-[_Note: This definition being merged with [Assessment](#assessment). Needs discussion._]
+_Note: This definition being merged with [Assessment](#assessment). Needs discussion._
 
 Parts are groups of subtests within a curriculum. A single part is roughly analogous to a week or another amount of time, during which the contents of the subtests are expected to be taught. 
 
@@ -53,7 +57,7 @@ A program that uses word and grapheme frequencies to generate word lists.
 
 ## T
 ### <a id='tangerine'></a>Tangerine
-A family of projects geared towards assessing literacy. Primarily these are different faces of the same program with the same codebase responding to different environments.
+A family of applications geared towards assessing literacy. Primarily these are different faces of the same program with the same codebase responding to different environments.
 ### <a id='tangerine_central'></a>Tangerine:Central
 The community [website](http://www.tangerinecentral.org/) with information, news, a forum and the application itself for [building assessments](http://www.tangerinecentral.org/app/) or [downloading](http://www.tangerinecentral.org/download) to your Android device. From here registered users can build assessments, use a mobile device to download the assessment, collect assessment data, and upload back to Tangerine:Central to be exported as a CSV file. 
 ### <a id='tangerine_core'></a> Tangerine:Core
