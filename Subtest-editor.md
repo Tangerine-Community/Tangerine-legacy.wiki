@@ -2,6 +2,8 @@
 
 ## Questions
 
+Please note that these methods and variables are only available on the `Question` level. While similar methods and variables may exist on other levels but these listed below are specific to `Question`s.
+
 ### Display Code
 
 Any code you supply in this field will execute when this question is shown. **Focus Mode** must be set to **on**, as the execution is tied to the `Question`'s `"show"` event. 
@@ -53,11 +55,11 @@ references the `SurveyView`, which has spawned `QuestionView`s, one of which is 
 
 #### Methods
 
-#####setAnswer( answer )
+#####@setAnswer( answer )
 
 `answer` must either be a string (if `Question.type` is `"open"` or `"single"`) or an `Object` if 
 
-#####setOptions( options )
+#####@setOptions( options )
 
 `options` is an array of objects containing two properties `label` and `value`. 
 
@@ -72,7 +74,7 @@ references the `SurveyView`, which has spawned `QuestionView`s, one of which is 
 
 `label` is what the user sees. `value` is what gets recorded in the database.
 
-#####setAnswer( answer )
+#####@setAnswer( answer )
 
 This will set the answer for a question, in effect, selecting an option for the user. `answer` is a string that is the `value` of an option.
 
