@@ -12,16 +12,19 @@ Based on Tom’s Hardware, charging times are as follows:
 * **9 hour to charge Kindle over USB**
 * **3 hour charge via AC power**
 
+Charging times for the Nexus 7 are approximately the same as for the Kindle Fire. 
+
 The voltage that a Kindle Fire charges with is 5V, but the current (amperage) varies based on the charging device:
 * Typical USB charge supply (from computer) is 2.5W (.5A)
 * Normal USB AC Adaptor is 5 W (1A)
 * Kindle Fire AC Adaptor is 9 W (1.8A)
+* Nexus 7 AC Adaptor is 5 W (2A)
 
 ![Kindle Fire AC Adapter](http://ecx.images-amazon.com/images/I/41bjrmahB1L._SL500_AA300_.jpg)
 
-Hence, the fastest charge comes only when a Kindle Fire AC Adaptor is used. But this requires AC voltage. We can get this from a hotel or from a car battery + inverter. 
+Hence, the fastest charge comes only when a Kindle Fire AC Adaptor (or Nexus 7 AC Adaptor for the Nexus) is used. But this requires AC voltage. We can get this from a hotel or from a car battery + inverter. 
 
-A typical small car battery inverter will put out about 150 watts continuously. This means that a car with an inverter could charge at max 14 Kindles without the inverter dying, but it would drain a typical car batter in about 8 hours, unless the motor is running, when it can do it continuously for the cost of fuel. Here's an example: [http://www.amazon.com/BESTEK-inverter-motorola-blackberry-notebook/dp/B003ODVN88/ref=sr_1_11?s=automotive&ie=UTF8&qid=1343743846&sr=1-11](http://www.amazon.com/BESTEK-inverter-motorola-blackberry-notebook/dp/B003ODVN88/ref=sr_1_11?s=automotive&ie=UTF8&qid=1343743846&sr=1-11) (14 Kindle calculation assume using an inverter plus a power strip to distribute the AC power to 14 AC to USB converters.)
+A typical small car battery inverter will put out about 150 watts continuously. This means that a car with an inverter could charge at max 14 Kindles (or Nexuses) without the inverter dying, but it would drain a typical car batter in about 8 hours, unless the motor is running, when it can do it continuously for the cost of fuel. Here's an example: [http://www.amazon.com/BESTEK-inverter-motorola-blackberry-notebook/dp/B003ODVN88/ref=sr_1_11?s=automotive&ie=UTF8&qid=1343743846&sr=1-11](http://www.amazon.com/BESTEK-inverter-motorola-blackberry-notebook/dp/B003ODVN88/ref=sr_1_11?s=automotive&ie=UTF8&qid=1343743846&sr=1-11) (14 Kindle calculation assume using an inverter plus a power strip to distribute the AC power to 14 AC to USB converters.)
 
 ![Inverter](http://ecx.images-amazon.com/images/I/41WQSGXgGuL._SL500_AA300_.jpg)
 
