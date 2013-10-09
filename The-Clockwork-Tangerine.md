@@ -8,9 +8,7 @@ This is a quick guide meant for developers to give an overview of the structure 
 
 At it's core, Tangerine is a [CouchApp](http://couchapp.org/). Meaning that we use [CouchDB](http://couchdb.apache.org/) to 1) serve our JavaScript files and 2) save the data we generate.
 
-We use [CoffeeScript](http://coffeescript.org/) because it's simplifies our development. We compile .coffee files to .js files with the help of a Ruby Gem called [watchr](http://rubygems.org/gems/watchr/), which basically runs a ruby script (e.g. `coffee -bc #{match}`, `couchapp push` ) whenever a *.coffee file is changed.
-
-We also use `docco` to generate annotated code and `less` to make CSS, both of which are also handled by our watchr script.
+We use [CoffeeScript](http://coffeescript.org/) because it's simplifies our development. We compile .coffee files to .js files with the help of a Ruby Gem called [listen](http://github.com/guard/listen), which basically runs a ruby script (e.g. `coffee -bc #{match}`, `couchapp push` ) whenever a *.coffee file is changed. We do some other fancy stuff there too but that's the gist of it. We also use `less` to make CSS.
 
 That's it.
 
