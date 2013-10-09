@@ -28,7 +28,7 @@ This is done. It's just a simple example to show you how to get started. At the 
 
 #Expression with constant
 
-This next example will use a constant, but we do this all the time in Tangerine when we say something like `ResultOfQuestion("q1") is "1"` we could say 1 instead of true.
+This next example will use a constant, but we do this all the time in Tangerine when we say something like `ResultOfQuestion("q1") is "1"` we could say true or T, instead of 1.
 
     p isnt T
 
@@ -38,7 +38,7 @@ The constant T always stays T, so we'll throw in the values for p and T at the s
     T      T
     F      T
 
-The cool part is doing the operator, we'll just write the result under the operator itself. 
+The cool part of this table is the operator(isnt or non equality), we'll just write the result under the operator itself. 
 
     p isnt T
     T   F  T
@@ -49,7 +49,7 @@ Try to do this one for yourself on a piece of paper. Just write down
 
     p and q
     
-Then fill in the input variables like we did in the very first example, and fill in the and operator's column last.
+Then fill in columns for the input variables `p` and `q`. Make sure you list every possible combination like we did in the very first example. Then fill in the `and` operator's column last.
  
 You should get something that looks like this.
 
@@ -59,9 +59,11 @@ You should get something that looks like this.
     F  F  T
     F  F  F
 
+Voila, that's the truth table for the `and` operator. Now you know exactly when something will be true, or in the case of Tangerine's skip logic, when something will skip. And the best part is you've mapped every possible case. 
+
 # More complications
 
-Let's say we've already written some code that looks like this `ResultOfQuestion('Q1') is "1" and ResultOfQuestion isnt "2"`. But it's not doing what we want it to do and we have no idea why. To get a better understanding of what is happening we can turn it into a truth table. It'll be really obvious then.
+Let's say we've already written some code that looks like this `ResultOfQuestion('Q1') is "1" and ResultOfQuestion isnt "2"`. But it's not doing what we want it to do and we have no idea why. We can diagnose what's going wrong and get a better understanding of what's really happening if we turn it into a truth table. From that point it's really obvious.
 
 First we need to simplify things a little `ResultOfQuestion('Q1')` is going to be `p` and `ResultOfQuestion('Q2')` will be `q`. 
 
@@ -71,7 +73,7 @@ Now we have
    
 Obviously since we have a 2 and we assume there are more values than T and F or even 0 and 1, we have to allow for our variables to become **all of the values in the question's options**. 
 
-Let's say `q` can be either `0`, `1` or `9`, and `p` can be either `1`, or `2`. We'll simply populate our table with those values to begin.
+Let's say that in our survey's question the value of `q` can be either `0`, `1` or `9`, and `p` can be either `1`, or `2`. We'll simply populate our table with those values to begin.
 
     q is "1" and p isnt "2"
     0            1
@@ -91,7 +93,7 @@ The constants are easy.
     9     1      1       2
     9     1      2       2
 
-There's a structure here that isn't apparent in the simpler examples. But now we have to ask, which operator do we do next? What really helps in this case are parens. So let's rewrite it to this `(q is "1") and (p isnt "2")`. PEMDAS, remmeber? It's kinda like that. Now it's obvious that we need to do the is or the isn't first because unless we know the result of those two things, we can't know what the and in the middle is taking for inputs. 
+There's a structure here that isn't apparent in the simpler examples. But now we have to ask, which operator do we do next? What really helps in this case are parens. So let's rewrite it to this `(q is "1") and (p isnt "2")`. PEMDAS, rememeber? It's kinda like that. Now it's obvious that we need to do the `is` or the `isnt` first because unless we know the result of those two things, we can't know what the `and` in the middle is taking for inputs. 
 
 It's up to you which to do first. I'm going to do both at the same time because it'll be like magic for you the reader.
 
@@ -103,7 +105,7 @@ It's up to you which to do first. I'm going to do both at the same time because 
      9  F  1        1   T   2
      9  F  1        2   F   2
  
-Notice we're back to T and F again. All that's left to do is a simple and operation between the is and isnt columns.
+Tada. Notice we're back to T and F again. All that's left to do is a simple and operation between the is and isnt columns.
 
     (q is "1") and (p isnt "2")
      0  F  1    F   1   T   2
@@ -119,11 +121,19 @@ Notice there's only one case in which the entire expression returns true. Now we
 
 Now you should be able to parse complicated logic by breaking it down into smaller more managable units and steps. This is literally what the computer is doing, so what better way than understand.
 
-If these tables are too complicated, you may be able to get away with a bit more simplification. For example, by removing most of the inputs p and q and only using one that will evaluate to true and then one that evaluates to false. So
+If the example table above was too complicated, you may be able to get away with a bit more simplification. And in truth it was. We're only interested in the cases where the input values either match our constants or they don't. 
+
+So for example, 
+
+if we remove most of the inputs for `p` and `q` 
+
+and only using inputs that will evaluate to either true or false, 
+
+we will get a truth table for
 
     (q is "1") and (p isnt "2")
 
-Turns into 
+that looks like
 
      (q is "1") and (p isnt "2")
       1   T 1    T   2   T   2
@@ -135,4 +145,4 @@ Have fun.
 
 # Assumptions
 
-There are many ways of doing truth tables. This is the one I find the easiest. I assume you're writing these down on paper but if you're typing things out it might be easier to do the operator columns in chunks.
+There are many ways of doing truth tables. This is the one I find the easiest. I assume you're writing these down on paper but you can type them out too as long as you're using a monospace or fixed-width font.
