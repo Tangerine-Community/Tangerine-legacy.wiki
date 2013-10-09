@@ -1,6 +1,20 @@
-## This wiki page aims to capture best practices around charging and keeping tablets charged.
+This page aims to capture best practices around charging and keeping tablets charged.
 
-Tablets should be chosen so that they can be used for a full day without running out of power. In order to conserve power the **wifi should be turned off and the brightness set to the lowest usable level**.
+***
+
+### Requirements
+
+Tablets should be chosen so that they can be used for a full day without running out of power. 
+
+### Usage 
+
+In order to conserve power while in use
+
+  * wifi, bluetooth and sync should be off
+  * mobile data should be off depending on your device
+  * the brightness should always be set to the lowest useable level.
+
+### Recharging
 
 Many places in the world that do not have grid electricity will still have a way to charge mobile phones. The solution is going to be different for each context. In general tablet users will need to take advantage of power whenever it is available. This could mean plugging it in at a school during use, or at a restaurant during lunch or at a hotel while sleeping.
 
