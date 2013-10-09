@@ -1,3 +1,6 @@
+_Note: this document refers to some old structures but is still kinda useful._
+
+
 This document serves as a notepad for a specific collaboration effort. Here we take the specs given from our managers and translate them into language specific to the structure of the program, providing pseudo-code and specific variable and function names as needed.
 
 ---
