@@ -24,7 +24,7 @@ The last column is always the easiest. Just flip flop between true and false.
     F T	
     F F	
 
-This is done. It's just a simple example to show you how to get started.
+This is done. It's just a simple example to show you how to get started. At the moment it doesn't say or mean anything but it shows all the possible combinations of two variables. Remember how to make this table.
 
 #Expression with constant
 
