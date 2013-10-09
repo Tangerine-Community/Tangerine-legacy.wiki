@@ -1,16 +1,23 @@
-Things have gone wrong. What do you do to recover?
+Something has gone wrong. What do you do to recover?
+
+***
+
+# First: take a deep breath
+
+Every group in Tangerine creates a backup group on a designated server when the group is created. These are continuously replicated and never deleted unless very specifically deleted. These backups are in turn backed up every single day up to a week, and less frequently thereafter.
 
 # Figure out what happened
 
-* Check the couchdb logs: [http://tangerine.iriscouch.com/_log?bytes=100000](http://tangerine.iriscouch.com/_log?bytes=100000)
+* Check the couchdb logs
 
 # Get the data back
 
-* Were documents accidentally deleted/changed? See this post for code on how to revert changes: [http://stackoverflow.com/questions/12133523/how-to-revert-changes-in-couchdb/12133557#12133557](http://stackoverflow.com/questions/12133523/how-to-revert-changes-in-couchdb/12133557#12133557)
+* If documents were changed or deleted, they can sometimes still be retrieved
+    * [http://stackoverflow.com/questions/12133523/how-to-revert-changes-in-couchdb/12133557#12133557](http://stackoverflow.com/questions/12133523/how-to-revert-changes-in-couchdb/12133557#12133557)
 
-* Is the database gone? We should have continuous replication of the main database to another server. Restore the database from there.
-
-* No backups? Check with the hosting provider for backups. Still no luck? Data from active projects should still be on the tablets. Couch push the appropriate branch/version from github (look here for clues: https://github.com/Tangerine-Community/Tangerine/commits/master) back to the central server. Saving to the cloud from the tablets will push all of the data from the tablets (expect this to take longer because all data must be sent). This will not push all of the assessments, subtests and questions though - they exist on the tablets but they are not included during a cloud save. One approach to get these back would be to add an upload assessments button to the app. The tablets would then in-app-update and use the upload assessments button to send the assessments back to the central server.
+* If the database is gone, our backups should contain copies and can be restore the database from there.
+  * Even in the astronomically rare event that our backups and the weekly backups are all gone, data from active projects should still be on the tablets. The next upload from the tablets will upload all previous data from the tablet as well. But remember, the more data uploaded the longer it will take. 
+  * This will not push all of the assessments, subtests and questions. Though they still exist on the tablets as well. If these need to be restored as well, that is possible by switching Tangerine to Satellite mode.
 
 # Fix the problem so that it won't happen again
 
