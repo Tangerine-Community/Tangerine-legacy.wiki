@@ -20,6 +20,9 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 [Data specification](https://github.com/Tangerine-Community/Tangerine/wiki/Data-Specification)
 
+[Browser Compatibility](https://github.com/Tangerine-Community/Tangerine/wiki/Browser-Compatibility)
+
+
 # Colaborations
 
 [Adding Grid Functionality](https://github.com/Tangerine-Community/Tangerine/wiki/Grid-collaboration-board)
