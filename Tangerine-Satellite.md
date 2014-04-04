@@ -32,7 +32,10 @@ At this time setting up a satellite is a bit of a multi-stepped process. Please 
 This process doesn't always go smoothly depending on what type of machine you're installing the Satellite. We've found that the following can be good places to check.
 
 1. Make sure you follow all the steps listed here.
-2. Try turning off any security policies or firewalls and trying again. (especially if replication does not start or hangs at 0%)
+
+2. Try updating your group and replicating the database from the server again. _Contact an admin if you need help._
+
+3. If replication does not seem to be working. Try turning off any security policies or firewalls and trying again. Especially if replication does not start or hangs at 0%. (See [status page](http://localhost:5984/_utils/status.html))
 
   _note: While CouchDB uses port 5984 for most of its API and user interface, it uses any number of ports during replication._ 
 
