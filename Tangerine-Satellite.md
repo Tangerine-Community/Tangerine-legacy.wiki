@@ -36,4 +36,4 @@ This process doesn't always go smoothly depending on what type of machine you're
 
   _note: While CouchDB uses port 5984 for most of its API and user interface, it uses any number of ports during replication._ 
 
-  If your computer hangs it can be useful to see what ports CouchDB is using, if another program is using the same port and sounds suspiciously like a security program, try to disable or kill it and then try replicating again. 
+  If your replication hangs it can be useful to see what ports CouchDB is using, if another program is using the same port and sounds suspiciously like a security program, try to disable or kill it and then try replicating again. (e.g Cisco AnyConnect Secure Mobility Solution)
