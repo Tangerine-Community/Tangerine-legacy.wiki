@@ -2,6 +2,8 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 # Guides
 
+[Reporting problems](https://github.com/Tangerine-Community/Tangerine/wiki/Reporting-problems)
+
 [Setting up a Satellite](https://github.com/Tangerine-Community/Tangerine/wiki/Tangerine-Satellite)
 
 [Display code help](https://github.com/Tangerine-Community/Tangerine/wiki/Display-Code-help)
