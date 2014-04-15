@@ -1,3 +1,5 @@
+_This document details the normal procedure used for setting up the server portion of an entire Tangerine system. The process may vary depending on your particular needs and situation._
+
 The Tangerine server is a collection of programs using CouchDB, written in Javascript, Ruby and PHP.
 
 The developers of Tangerine use a Digital Ocean server running Ubuntu 12.10.
