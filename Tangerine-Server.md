@@ -6,6 +6,8 @@ The developers of Tangerine use a Digital Ocean server running Ubuntu 12.10.
 
 Make sure to note in the configuration files pasted below portions that say "# Change this"
 
+## Installation
+
 Install apache, passenger, ruby, sinatra
 
     sudo apt-get install ruby-dev git apache2 couchdb curl wget ant help2man make gcc zlib1g-dev libssl-dev rake help2man rubygems libcurl4-openssl-dev ruby1.8-dev  apache2-prefork-dev libapr1-dev libaprutil1-dev
