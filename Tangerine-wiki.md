@@ -2,6 +2,8 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 # Guides
 
+[Tangerine Server](https://github.com/Tangerine-Community/Tangerine/wiki/Tangerine-Server) - Setting up your own Tangerine system
+
 [Reporting problems](https://github.com/Tangerine-Community/Tangerine/wiki/Reporting-problems)
 
 [Setting up a Satellite](https://github.com/Tangerine-Community/Tangerine/wiki/Tangerine-Satellite)
@@ -14,6 +16,8 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 # References
 
+[Timestamps](https://github.com/Tangerine-Community/Tangerine/wiki/Timestamps) - Understanding the results
+
 [The Clockwork Tangerine](https://github.com/Tangerine-Community/Tangerine/wiki/The-Clockwork-Tangerine) - Introduction to development technologies
 
 [Subtest Editor](https://github.com/Tangerine-Community/Tangerine/wiki/Subtest-editor)
@@ -24,6 +28,7 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 [Browser Compatibility](https://github.com/Tangerine-Community/Tangerine/wiki/Browser-Compatibility)
 
+[Disaster Recovery](https://github.com/Tangerine-Community/Tangerine/wiki/Disaster-Recovery)
 
 # Colaborations
 
