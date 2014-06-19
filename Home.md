@@ -30,6 +30,6 @@ Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
 
 [Disaster Recovery](https://github.com/Tangerine-Community/Tangerine/wiki/Disaster-Recovery)
 
-# Colaborations
+# Working documents
 
 [Adding Grid Functionality](https://github.com/Tangerine-Community/Tangerine/wiki/Grid-collaboration-board)
