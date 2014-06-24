@@ -1,9 +1,14 @@
-# Release Cycles
+# Cycle
 
-Roughly two weeks per Wednesday release with weekly stakeholder checkins.
+Releases should be scheduled for every other Wednesday. Stakeholder checkins occur every Wednesday.
 
-Checkins should include progress updates, planning for next release, milestone agreement and specification review.
+Checkin agenda is as follows
 
+  * progress updates
+  * planning for next release
+  * milestone agreement
+  * specification review
+  
 # Versions
 
 A.B.C-build
