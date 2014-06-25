@@ -1,5 +1,4 @@
 
-
 This document should define the requirements, basic elements and expectations of the import feature. It should be kept up to date and include 
 
 This feature allows users to design assessments with spreadsheet program and import them for use in Tangerine.
@@ -26,3 +25,7 @@ For this document
 5. When user pastes spreadsheet, a summary should display what is ready to be imported
     * show sanity check
 6. import button should save documents
+
+# resources
+
+[Spreadsheet Example](https://docs.google.com/spreadsheets/d/1xMJlSNpagKDs2lk-c01bDJXgvX5CNIofL9bLYelhbrU/edit?usp=sharing)
