@@ -1,4 +1,4 @@
-Welcome to the Tangerine wiki. Be bold! Update and correct liberally.
+Welcome to the Tangerine :tangerine: wiki. Be bold! Update and correct liberally.
 
 # Guides
 
