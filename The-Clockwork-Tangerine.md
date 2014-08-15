@@ -10,7 +10,7 @@ At it's core, Tangerine is a [CouchApp](http://couchapp.org/). Meaning that we u
 
 We use [CoffeeScript](http://coffeescript.org/) because it's simplifies our development. We compile .coffee files to .js files with the help of a Ruby Gem called [listen](http://github.com/guard/listen), which basically runs a ruby script (e.g. `coffee -bc #{match}`, `couchapp push` ) whenever a *.coffee file is changed. We do some other fancy stuff there too but that's the gist of it. We also use `less` to make CSS.
 
-That's it.
+That's it. Each branch should have an up to date `README.markdown` file with more detailed info.
 
 ## Android-ing
 
