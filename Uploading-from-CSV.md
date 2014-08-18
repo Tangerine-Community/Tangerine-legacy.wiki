@@ -2,6 +2,14 @@
 
 Tangerine allows users to upload CSV files in order to quickly create assessments. The uploader is simple to use, and the syntax used to create an assessment is also minimalist.
 
+**Table of Contents**
+
+* [1. Syntax]()
+  * [1.1: Making an Assessment]()
+  * [1.2: Making a Subtest]()
+  * [1.3: Making a Question]()
+* [2. Fixing Errors]()
+
 # 1. Syntax
 Assessments are essentially composed of subtests, subtests of questions, and questions of options. This nested structure is reflected in the CSV files through indentation. Additional indentation signals that the indented lines are a component of the less indented line above.
 
