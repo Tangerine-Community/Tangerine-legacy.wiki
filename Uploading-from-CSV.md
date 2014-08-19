@@ -350,6 +350,8 @@ Letter Identification
 ```
 
 #3. Fixing Errors
+We all get a little broken from time to time. Luckily, the uploader tries to cooperate with you so you can work together again! Sometimes the uploader doesn't know exactly what the problem is, and makes its best guess. 
+
 ###Expected a single cell filled, but instead found 0
 Usually this means that the uploader did not recognize a subtest declaration when it expected one. This could be caused by an extra line.
 
