@@ -290,12 +290,11 @@ Consent
 Date and Time
 	prototype	datetime
 
-GPS
-	prototype	gps
-
 Student ID
 	prototype	id
 
+GPS
+	prototype	gps
 
 Student Survey				
 	prototype	survey		
@@ -344,6 +343,4 @@ Letter Identification
 	items	a b c d e f g		
 	autostop	1		
 	timer	62		
-	language	111342		
-
 ```
