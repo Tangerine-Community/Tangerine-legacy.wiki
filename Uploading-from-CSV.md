@@ -46,12 +46,12 @@ Trailing tabs are ignored. Make sure to separate subsequent subtests with an ext
 
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'consent'|YES|must be specified|	prototype	consent|
+|prototype|What type of subtest to make. Should be 'consent'|**YES**|must be specified|	prototype	consent|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Consent		|
+|name|what to call the subtest|**YES**|must be specified|Consent		|
 
 ###Example
 ```
@@ -62,12 +62,12 @@ Consent
 ##1.3: Date and Time
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'datetime'|YES|must be specified|	prototype	datetime|
+|prototype|What type of subtest to make. Should be 'datetime'|**YES**|must be specified|	prototype	datetime|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Date and Time		|
+|name|what to call the subtest|**YES**|must be specified|Date and Time		|
 
 ###Example
 ```
@@ -78,12 +78,12 @@ Date and Time
 ##1.4: GPS
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'gps'|YES|must be specified|	prototype	gps|
+|prototype|What type of subtest to make. Should be 'gps'|**YES**|must be specified|	prototype	gps|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|GPS		|
+|name|what to call the subtest|**YES**|must be specified|GPS		|
 
 ###Example
 ```
@@ -94,12 +94,12 @@ GPS
 ##1.5: Student ID
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'id'|YES|must be specified|	prototype	id|
+|prototype|What type of subtest to make. Should be 'id'|**YES**|must be specified|	prototype	id|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Student ID		|
+|name|what to call the subtest|**YES**|must be specified|Student ID		|
 
 ###Example
 ```
@@ -109,14 +109,14 @@ Student ID
 ##1.6: Location Subtest 
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'location'|YES|must be specified|	prototype	location|
+|prototype|What type of subtest to make. Should be 'location'|**YES**|must be specified|	prototype	location|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Locations		|
-|levels|Levels in the school identifying information|Yes|must be specified|levels SchoolName, SchoolCode, Zone, Region|
-|locations|individual schools. specified somewhat oddly; see the example below|Yes|must be specified|see below|
+|name|what to call the subtest|**YES**|must be specified|Locations		|
+|levels|Levels in the school identifying information|**YES**|must be specified|levels SchoolName, SchoolCode, Zone, Region|
+|locations|individual schools. specified somewhat oddly; see the example below|**YES**|must be specified|see below|
 
 Here is an example location survey. Note that the first variable is an identifier, and so is followed by a tab. All the remaining variables are delimited by commas.
 ```
@@ -135,12 +135,12 @@ Survey Subtests are composed of questions, and are generally used for student, t
 
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'survey'|YES|must be specified|	prototype	survey|
+|prototype|What type of subtest to make. Should be 'survey'|**YES**|must be specified|	prototype	survey|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	"Hello, my name is ___ and I will be giving you a test today..."|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Student Survey		|
+|name|what to call the subtest|**YES**|must be specified|Student Survey		|
 |prompt|prompt for survey|NO|none|	prompt	Prompt| 
 |gridLinkId|not totally sure what this does|NO|None|	gridLinkID	sdfkjsldfjsf|
 |fontFamily|font to display subtest in|NO|Default font|	fontFamily	font-awesome|
@@ -154,7 +154,7 @@ Questions are indented one further, and have the options
 |name|what to call the question|no|None|has_radio|
 |hint|the grey text that will show up before typing in a response|NO|None|"your name here"|
 |type|Single or multiple responses accepted|NO|single|type	multiple|
-|options|Response options. See example below.|YES|must be specified|options<br>yes	1<br>no	0|
+|options|Response options. See example below.|**YES**|must be specified|options<br>yes	1<br>no	0|
 |skipLogic|Skip logic can be enetered|NO|None|See skip logic|
 |skippable|make this section skippable|NO|false|skippable	true|
 |customValidationCode||NO|None||
@@ -196,16 +196,16 @@ Classroom Observations subtests are created almost identically to Survey Subtest
 
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'survey'|YES|must be specified|	prototype	survey|
+|prototype|What type of subtest to make. Should be 'survey'|**YES**|must be specified|	prototype	survey|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	"Hello, my name is ___ and I will be giving you a test today..."|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|		skippable	true|
-|name|what to call the subtest|YES|must be specified|Student Survey		|
+|name|what to call the subtest|**YES**|must be specified|Student Survey		|
 |prompt|prompt for survey|NO|none|	prompt	Prompt| 
 |fontFamily|font to display subtest in|NO|Default font|	fontFamily	font-awesome|
-|totalSeconds|total seconds for observation|Yes|0|totalSeconds	5|
-|intervalLength|number of seconds between observations|Yes|0|intervalLength	60|
+|totalSeconds|total seconds for observation|**YES**|0|totalSeconds	5|
+|intervalLength|number of seconds between observations|**YES**|0|intervalLength	60|
 |focusMode||No|false|focusMode	true|
 
 ```
@@ -228,22 +228,22 @@ Start by declaring a name, and then indenting further to specify properties.
 
 |Attribute|Description|Required|Default|Example|
 |---------|-----------|--------|-------|-------|
-|prototype|What type of subtest to make. Should be 'grid'|YES|must be specified|	prototype	grid|
+|prototype|What type of subtest to make. Should be 'grid'|**YES**|must be specified|	prototype	grid|
 |studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	"Hello, my name is ___ and I will be giving you a test today..."|
 |enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
 |transitionComment|Transition Comment|NO|None|	transitionComment	Make sure to mark last attempted|
 |skippable|make this section skippable|NO|false|	skippable	true|
-|name|what to call the subtest|YES|must be specified|Letter Sounds|
+|name|what to call the subtest|**YES**|must be specified|Letter Sounds|
 |prompt|prompt for survey|NO|none|prompt	Prompt| 
 |gridLinkId|not totally sure what this does|NO|None|gridLinkID	sdfkjsldfjsf|
 |fontFamily|font to display subtest in|NO|Default font|fontFamily	font-awesome|
-|items|Items to include|YES|must be specified|items	a b c d e f g h|
+|items|Items to include|**YES**|must be specified|items	a b c d e f g h|
 |columns|Number of columns in assessment|No|0|	columns	10|
 |autostop|After how many questions should the student be stopped|No|None|	autostop	10|
 |timer|Time given for subtest|no|60|	timer	180|
 |rtl|Read right-to-left|No|false|	rtl	true|
 |backButton|Allow the back button|No|	backButton	false|
-|language|ISO Code of the language|Yes|must be specified|	language	111310|
+|language|ISO Code of the language|**YES**|must be specified|	language	111310|
 |customValidationCode||NO|None||
 |customValidationMessage||NO|None||
 |displayCode||NO|None||
@@ -255,7 +255,7 @@ Start by declaring a name, and then indenting further to specify properties.
 |fontSize|Size of font|No|medium|	fontSize	large|
 |layoutMode|Allow portrait orientation|No|fixed||
 |randomize|Randomly order items|No|false|	randomize	true|
-|variableName|Prefix for all the items|Yes|must be specified|	variableName	letter_sound|
+|variableName|Prefix for all the items|**YES**|must be specified|	variableName	letter_sound|
 
 So an example is
 ```
