@@ -18,7 +18,10 @@ Note: The values are tab and not comma-delimited. This is so that commas can be 
   * [1.9: Making a Classroom Observation Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#19-making-a-classroom-observation-subtest)
   * [1.10: Making a Grid Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#110-making-a-grid-subtest)
 * [2. Example Assessment](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#2-example-assessment)
-* [3. Fixing Errors]()
+* [3. Error FAQ](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#3-fixing-errors)
+  * [Expected a single cell filled, but instead found 0](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV)
+  * [Expected 1-cell indent. Either the line was indented too far, or you intended to create a new section on the line above.](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV)
+  * [Unknown prototype (locations) in subtest # 2](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#unknown-prototype-locations-in-subtest--2)
 
 # 1. Syntax
 Assessments are essentially composed of subtests, subtests of questions, and questions of options. This nested structure is reflected in the CSV files through indentation. Additional indentation signals that the indented lines are a component of the less indented line above.
