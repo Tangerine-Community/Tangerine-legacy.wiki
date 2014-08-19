@@ -106,8 +106,31 @@ GPS
 Student ID
 	prototype	id
 ```
+##1.6: Location Subtest 
+|Attribute|Description|Required|Default|Example|
+|---------|-----------|--------|-------|-------|
+|prototype|What type of subtest to make. Should be 'location'|YES|must be specified|	prototype	location|
+|studentDialog|Text that the enumerator should read to the student|NO|None|		studentDialog	Hello, my name is ___ and I will be giving you a test today...|
+|enumeratorHelp|A hint for the enumerator|NO|None|		enumeratorHelp	Allow the student three seconds before moving him on to the next question|
+|transitionComment|Transition Comment|NO|None|		transitionComment	Make sure to mark last attempted|
+|skippable|make this section skippable|NO|false|		skippable	true|
+|name|what to call the subtest|YES|must be specified|Locations		|
+|levels|Levels in the school identifying information|Yes|must be specified|levels SchoolName, SchoolCode, Zone, Region|
+|locations|individual schools. specified somewhat oddly; see the example below|Yes|must be specified|see below|
 
-##1.6: Making a Survey Subtest
+Here is an example location survey. Note that the first variable is an identifier, and so is followed by a tab. All the remaining variables are delimited by commas.
+```
+Location
+	prototype	location
+	levels	SchoolName, SchoolCode, Zone, Region
+	locations
+		Arya Primary	50218,Juja Road,Nairobi
+		City Primary School	50219,Juja Road,Nairobi
+		Mau	50119,Dandora Zone,Nairobi
+		Mihango	50120,Dandora Zone,Nairobi
+```
+
+##1.7: Making a Survey Subtest
 Survey Subtests are composed of questions, and are generally used for student, teacher, and head teacher surveys as well as for consent and demographic sections. Start by specifying the name, then indent further and specify properties. Survey Subtests can include:
 
 |Attribute|Description|Required|Default|Example|
@@ -122,7 +145,7 @@ Survey Subtests are composed of questions, and are generally used for student, t
 |gridLinkId|not totally sure what this does|NO|None|	gridLinkID	sdfkjsldfjsf|
 |fontFamily|font to display subtest in|NO|Default font|	fontFamily	font-awesome|
 
-##1.7: Adding a question to a subtest
+##1.8: Adding a question to a subtest
 Questions are indented one further, and have the options
 
 |Attribute|Description|Required|Default|Example|
@@ -130,7 +153,6 @@ Questions are indented one further, and have the options
 |prompt|prompt for question|NO|none|prompt	Do you have a radio?| 
 |name|what to call the question|no|None|has_radio|
 |hint|the grey text that will show up before typing in a response|NO|None|"your name here"|
-|linkedGridScore|Not sure|NO|0|linkedGridScore	2|
 |type|Single or multiple responses accepted|NO|single|type	multiple|
 |options|Response options. See example below.|YES|must be specified|options<br>yes	1<br>no	0|
 |skipLogic|Skip logic can be enetered|NO|None|See skip logic|
@@ -169,7 +191,7 @@ Student Survey
 			no	0	
 ```
 
-##1.8: Making a Classroom Observation Subtest
+##1.9: Making a Classroom Observation Subtest
 Classroom Observations subtests are created almost identically to Survey Subtests
 
 |Attribute|Description|Required|Default|Example|
@@ -201,7 +223,7 @@ Classroom Observation
 			yes	1
 			no	0
 ```
-##1.9: Making a Grid Subtest
+##1.10: Making a Grid Subtest
 Start by declaring a name, and then indenting further to specify properties.
 
 |Attribute|Description|Required|Default|Example|
@@ -247,10 +269,21 @@ Letter Identification
 ```
 
 #2. Example Assessment
+The example assessment contains a location, consent, gps, date and time, student id, letter sound, student survey, and classroom observation section. If you copy this into the uploader and save it, you can then run the test and verify that it contains these 8 sections. 
+
 ```
 Assessment Name				
-	prototype	assessment		
-
+	prototype	assessment	
+		
+Location
+	prototype	location
+	levels	SchoolName, SchoolCode, Zone, Region
+	locations
+		Arya Primary	50218,Juja Road,Nairobi
+		City Primary School	50219,Juja Road,Nairobi
+		Mau	50119,Dandora Zone,Nairobi
+		Mihango	50120,Dandora Zone,Nairobi
+		
 Consent
 	prototype	consent
 
@@ -262,6 +295,7 @@ GPS
 
 Student ID
 	prototype	id
+
 
 Student Survey				
 	prototype	survey		
@@ -303,7 +337,7 @@ Classroom Observation
 			label	value
 			yes	1
 			no	0
-			
+
 Letter Identification				
 	variableName	letter_id		
 	prototype	grid		
@@ -311,5 +345,5 @@ Letter Identification
 	autostop	1		
 	timer	62		
 	language	111342		
-	
+
 ```
