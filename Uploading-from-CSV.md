@@ -12,7 +12,7 @@ Note: The values are tab and not comma-delimited. This is so that commas can be 
   * [1.3: Making a Date and Time subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#13-date-and-time)
   * [1.4: Making a GPS subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#14-gps)
   * [1.5: Making a Student ID subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#15-student-id)
-  * [1.6: Making a Location Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#16-location-subtest
+  * [1.6: Making a Location Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#16-location-subtest)
   * [1.7: Making a Survey Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#17-making-a-survey-subtest)
   * [1.8: Making a Question](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#18-adding-a-question-to-a-subtest)
   * [1.9: Making a Classroom Observation Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#19-making-a-classroom-observation-subtest)
