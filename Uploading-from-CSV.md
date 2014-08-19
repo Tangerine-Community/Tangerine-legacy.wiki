@@ -269,7 +269,7 @@ Letter Identification
 ```
 
 #2. Example Assessment
-The example assessment contains a location, consent, gps, date and time, student id, letter sound, student survey, and classroom observation section. If you copy this into the uploader and save it, you can then run the test and verify that it contains these 8 sections. 
+The example assessment contains a location, consent, gps, date and time, student id, letter sound, student survey, and classroom observation section. If you use this in the uploader and save it, you can then run the test and verify that it contains these 8 sections. Note that you won't be able to copy/paste this since tab's don't render on this page, or in any HTML. Instead, copy this into your favorite text editor and copy from there.
 
 ```
 Assessment Name				
