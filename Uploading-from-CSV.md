@@ -37,7 +37,7 @@ So then if we wanted to include all these options, our assessment declaration wo
 My Assessment			
 	prototype	assessment	
 	assessmentID	3834-3454-3232-3434
-	sequences	1,2,3,4&#124;1,4,2,3&#124;3,1,2,4
+	sequences	1,2,3,4|1,4,2,3|3,1,2,4
 	archived	true
 ```
 Trailing tabs are ignored. Make sure to separate subsequent subtests with an extra line!
