@@ -40,7 +40,7 @@ My Assessment
 	sequences	1,2,3,4|1,4,2,3|3,1,2,4
 	archived	true
 ```
-Trailing tabs are ignored. Make sure to separate subsequent subtests with an extra line!
+Trailing tabs are ignored. Make sure to separate subsequent subtests with exactly one extra line!
 
 ##1.2: Consent Subtest
 
