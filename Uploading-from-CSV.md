@@ -6,18 +6,18 @@ Note: The values are tab and not comma-delimited. This is so that commas can be 
 
 **Table of Contents**
 
-* [1. Syntax]()
-  * [1.1: Making an Assessment]()
-  * [1.2: Making a Consent Subtest]()
-  * [1.3: Making a Date and Time subtest]()
-  * [1.4: Making a GPS subtest]()
-  * [1.5: Making a Student ID subtest]()
-  * [1.6: Making a Survey Subtest]()
-  * [1.7: Making a Question]()
-  * [1.8: Making a Classroom Observation Subtest]()
-  * [1.9: Making a Grid Subtest]()
-* [2. Example Assessment]()
-* [3. Fixing Errors]()
+* [1. Syntax](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#1-syntax)
+  * [1.1: Making an Assessment](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#11-making-an-assessment)
+  * [1.2: Making a Consent Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#12-consent-subtest)
+  * [1.3: Making a Date and Time subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#13-date-and-time)
+  * [1.4: Making a GPS subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#14-gps)
+  * [1.5: Making a Student ID subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#15-student-id)
+  * [1.6: Making a Location Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#16-location-subtest
+  * [1.7: Making a Survey Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#17-making-a-survey-subtest)
+  * [1.8: Making a Question](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#18-adding-a-question-to-a-subtest)
+  * [1.9: Making a Classroom Observation Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#19-making-a-classroom-observation-subtest)
+  * [1.10: Making a Grid Subtest](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#110-making-a-grid-subtest)
+* [2. Example Assessment](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV#2-example-assessment)
 
 # 1. Syntax
 Assessments are essentially composed of subtests, subtests of questions, and questions of options. This nested structure is reflected in the CSV files through indentation. Additional indentation signals that the indented lines are a component of the less indented line above.
