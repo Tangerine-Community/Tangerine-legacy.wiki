@@ -30,6 +30,7 @@ Welcome to the Tangerine :tangerine: wiki. Be bold! Update and correct liberally
 
 [Disaster Recovery](https://github.com/Tangerine-Community/Tangerine/wiki/Disaster-Recovery)
 
+[Uploading an Assessment in CSV form[(https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV)
 # Working documents
 
 [Adding Grid Functionality](https://github.com/Tangerine-Community/Tangerine/wiki/Grid-collaboration-board)
