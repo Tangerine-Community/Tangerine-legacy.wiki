@@ -1,15 +1,8 @@
-
 This document should define the requirements, basic elements and expectations of the import feature. It should be kept up to date and include 
 
 This feature allows users to design assessments with spreadsheet program and import them for use in Tangerine.
 
-## Todo
-
-For this document
-
-* Define fields that will map to json properties
-* define which formatting errors to try to catch
-* What kind of preview/sanity check should we show?
+See [feature documentation](https://github.com/Tangerine-Community/Tangerine/wiki/Uploading-from-CSV) for usage.
 
 ## Specification
 
