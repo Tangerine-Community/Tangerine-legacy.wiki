@@ -35,6 +35,3 @@ Welcome to the Tangerine :tangerine: wiki. Be bold! Update and correct liberally
 
 [Adding Grid Functionality](https://github.com/Tangerine-Community/Tangerine/wiki/Grid-collaboration-board)
 
-## Specifications
-
-[Spreadsheet assessment import](https://github.com/Tangerine-Community/Tangerine/wiki/Spec:-Spreadsheet-assessment-import)
